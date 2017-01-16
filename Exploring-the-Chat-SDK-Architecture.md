@@ -1,4 +1,3 @@
-#Exploring the Chat SDK Architecture
 The Chat SDK is designed to be modular and extensible. This is reflected in the architecture of the project. 
 
 ![Chat SDK Architecture](http://img.chatcatapp.com/chatsdk/module_explanation.png) 
