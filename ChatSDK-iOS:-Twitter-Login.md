@@ -14,10 +14,10 @@ Now you must configure your app with your ChatSDK project.
 
 + Open your projects Info.plist
 + Open `chat_sdk -> twitter` 
-+ Add your **Consumer Key** in the `api_key` fied
++ Add your **Consumer Key** in the `api_key` field
 + Add your **Consumer Secret** in the `secret` field
 + Open `URL types` and add a new Item Dictionary (with Document role as editor - see example project if needed)
-+ Copy your **Consumer key** into the `Item 0` field preceeded by twitterkit- (e.g. twitterkit-0123456789)
++ Copy your **Consumer key** into the `Item 0` field preceded by twitterkit- (e.g. twitterkit-0123456789)
 
 ####Configuring your Firebase account
 
