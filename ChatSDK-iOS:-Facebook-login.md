@@ -32,7 +32,7 @@ Navigate to the settings page of your Facebook developers account
 + Set **Log in-app purchase events automatically** to **off**
 + Click the App Review tab and **enable access** by the general public
 
-####Configuring with your Firebase account
+####Configuring your Firebase account
 
 1. Navigate to your Facebook app dashboard
 2. Copy your **AppID** and **App Secret**
