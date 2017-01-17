@@ -36,7 +36,7 @@ Navigate to the settings page of your Facebook developers account
 
 1. Navigate to your Facebook app dashboard
 2. Copy your **AppID** and **App Secret**
-3. Navigate to your Firebase dashboard
+3. Navigate to your [Firebase dashboard](https://console.firebase.google.com/)
 4. Click your Firebase app
 5. Click **Authentication** and then **SIGN-IN METHOD**
 6. Open the Facebook row and enable Facebook authentication
