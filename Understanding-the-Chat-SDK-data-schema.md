@@ -1,4 +1,3 @@
-#Firebase Data Schema
 ###Summary
 This article talks about the following:
 
