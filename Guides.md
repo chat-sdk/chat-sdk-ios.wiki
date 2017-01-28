@@ -1,4 +1,3 @@
-##Guides
 ####Setup
 
 1. [Backendless Configuration](https://github.com/chat-sdk/chat-sdk-ios/wiki/ChatSDK-iOS:-Backendless-Configuration)
