@@ -10,4 +10,5 @@
 
 1. [Exploring the Chat SDK Architecture](https://github.com/chat-sdk/chat-sdk-ios/wiki/Exploring-the-Chat-SDK-Architecture)
 2. [Understanding the Chat SDK database](https://github.com/chat-sdk/chat-sdk-ios/wiki/Understanding-the-Chat-SDK-data-schema)
+3. [Understanding search in Chat SDK](https://github.com/chat-sdk/chat-sdk-ios/wiki/Understanding-search-in-Chat-SDK)
 
