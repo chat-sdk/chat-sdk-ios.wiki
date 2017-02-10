@@ -1,6 +1,6 @@
-##Configuring the ChatSDK Facebook login
+##Configuring the Chat SDK Facebook login
 
-The ChatSDK comes preconfigured on our test Facebook accounts meaning there is some configuration required to set up your own project. 
+The Chat SDK comes preconfigured on our test Facebook accounts meaning there is some configuration required to set up your own project. 
 
 >**NOTE:** You will need to have a Firebase account already created to complete this tutorial
 
@@ -10,7 +10,7 @@ The ChatSDK comes preconfigured on our test Facebook accounts meaning there is s
 + Navigate to the **Keys and Access Tokens** page
 + Copy the **Consumer Key** and **Consumer Secret**
 
-Now you must configure your app with your ChatSDK project. 
+Now you must configure your app with your Chat SDK project. 
 
 + Open your projects Info.plist
 + Open `chat_sdk -> twitter` 
@@ -31,4 +31,4 @@ Now you must configure your app with your ChatSDK project.
 10. Add your OAuth redirect to the **Callback URL** field
 11. Save your changes
 
-Twitter is now configured to your custom ChatSDK project 
+Twitter is now configured to your custom Chat SDK project 
