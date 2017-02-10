@@ -1,6 +1,6 @@
-##Configuring the Backendless for the ChatSDK
+##Configuring the Backendless for the Chat SDK
 
-The ChatSDK relies on Backendless for push notifications. Some configuration is required to get push notifications for your project.
+The Chat SDK relies on Backendless for push notifications. Some configuration is required to get push notifications for your project.
 
 ####Create a Backendless Developers Account
 + Go to the [Backendless dashboard](https://backendless.com/)
@@ -9,7 +9,7 @@ The ChatSDK relies on Backendless for push notifications. Some configuration is 
 + Click on your app's **settings page**
 + Copy the **Application ID** and the **iOS Secret Key**
 
-Now you must configure your app with your ChatSDK project. 
+Now you must configure your app with your Chat SDK project. 
 
 + Open your projects Info.plist
 + Open `chat_sdk -> backendless` 
@@ -24,7 +24,7 @@ To hook up the push notifications, we recommend using the Backendless documentat
 + Backendless Push notification [iOS guide](https://backendless.com/ios-push-notifications-with-backendless/)
 + Backendless Push notification [iOS video guide](https://youtu.be/nIbv0GUyZ_Q?t=1292)
 
->**Note:** The ChatSDK contains all the needed push notification code, no more code needs to be added from these tutorials.
+>**Note:** The Chat SDK contains all the needed push notification code, no more code needs to be added from these tutorials.
 
 >**Note:** You must enter a password for your p12 certificate. If the password is left blank push notifications will not work.
 
@@ -34,4 +34,4 @@ It is worth being extremely careful with the push notification set up. If you mi
 
 Push notifications should not be set up in your project and can be sent to other users in private messages.
 
->**Note:** Push notifications are disabled in the ChatSDK for public messages due to the high volumes which would be sent
+>**Note:** Push notifications are disabled in the Chat SDK for public messages due to the high volumes which would be sent
