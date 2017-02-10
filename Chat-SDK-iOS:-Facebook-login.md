@@ -1,6 +1,6 @@
-##Configuring the ChatSDK Facebook login
+##Configuring the Chat SDK Facebook login
 
-The ChatSDK comes preconfigured on our test Facebook accounts meaning there is some configuration required to set up your own project. 
+The Chat SDK comes preconfigured on our test Facebook accounts meaning there is some configuration required to set up your own project. 
 
 >**NOTE:** You will need to have a Firebase account already created to complete this tutorial
 
@@ -12,7 +12,7 @@ The ChatSDK comes preconfigured on our test Facebook accounts meaning there is s
 
 >**Note:**A guide can be found [here](https://developers.facebook.com/docs/ios/getting-started). You only need to complete step 1. 
 
-Now you must configure your app with your ChatSDK project. 
+Now you must configure your app with your Chat SDK project. 
 
 + Open your projects Info.plist
 + Open the `chat_sdk -> facebook` and add your AppID in the `app_id` field
@@ -46,4 +46,4 @@ Navigate to the settings page of your Facebook developers account
 10. Add your OAuth redirect to the **Valid OAuth redirect URLs** field
 11. Save your changes
 
-Facebook is now configured to your custom ChatSDK project 
+Facebook is now configured to your custom Chat SDK project 
