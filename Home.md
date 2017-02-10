@@ -1,6 +1,6 @@
 ####Setup
 
-1. [Backendless Configuration](https://github.com/chat-sdk/chat-sdk-ios/wiki/ChatSDK-iOS:-Backendless-Configuration)
+1. [Backendless Configuration](https://github.com/chat-sdk/chat-sdk-ios/wiki/Chat-SDK-iOS:-Backendless-Configuration)
 2. [Backendless push and file upload](https://github.com/chat-sdk/chat-sdk-ios/wiki/Backendless-push-and-file-upload)
 3. [Facebook Login](https://github.com/chat-sdk/chat-sdk-ios/wiki/Chat-SDK-iOS:-Facebook-login)
 4. [Twitter Login](https://github.com/chat-sdk/chat-sdk-ios/wiki/Chat-SDK-iOS:-Twitter-Login)
