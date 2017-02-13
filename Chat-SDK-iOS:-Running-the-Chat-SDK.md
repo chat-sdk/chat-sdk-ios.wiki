@@ -22,10 +22,12 @@ We recommend cloning the project to access it. Cloning the project allows you to
 + Change the consoles directory to this folder
 + In the Chat SDK repositoty click on the `Clone or download` button
 + Copy the github URL provided
-+ Then call the following in your console:
++ Call the following in your console:
 
-    git clone https://github.com/chat-sdk/chat-sdk-ios.git
-    
+```
+git clone https://github.com/chat-sdk/chat-sdk-ios.git
+```   
+ 
 ####Download the project
 
 + Click the `Clone or download` button
