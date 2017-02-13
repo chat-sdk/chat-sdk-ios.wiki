@@ -57,4 +57,4 @@ You can see the `Xcode` and `XcodeSwift` folders. These are the Objective-C and 
 
 The chat will now run with all the social media and different login types active. These are set up on our test accounts but are great to allow you to trial the app before adding it to your application.
 
-Read the next tutorial to see how to add the Chat SDK to a custom project.
+Read the [next tutorial](https://github.com/chat-sdk/chat-sdk-ios/wiki/Chat-SDK-iOS:-Adding-Chat-SDK-to-your-existing-project) to see how to add the Chat SDK to a custom project.
