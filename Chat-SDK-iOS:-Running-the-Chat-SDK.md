@@ -2,6 +2,8 @@ The Chat SDK comes ready to run straight out of the box. You can load, compile a
 
 Before you start we recommend watching the following video which runs through the entire process. You can then work through with the step by step instructions below.
 
+<a href="https://www.youtube.com/watch?v=3zfc864Qf-4" target="_blank"">![Run the Chat SDK](http://chatsdk.co/wp-content/uploads/2017/02/ChatSDKAdd.png)</a>
+
 ##Downloading Chat SDK from Github
 
 There are a number of ways you can access the Chat SDK from Github:
