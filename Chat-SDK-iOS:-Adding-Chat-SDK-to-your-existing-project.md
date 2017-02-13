@@ -2,7 +2,7 @@ When using the Chat SDK you can either add it to a current project or build your
 
 Before you start we recommend watching the following video which runs through the entire process.
 
-<a href="https://www.youtube.com/watch?v=oeQhIN9utvE" rel="Add Chat SDK to custom project target="_blank"">![Add Chat SDK to custom project](http://chatsdk.co/wp-content/uploads/2017/02/CustomChatSDK.png)</a>
+<a href="https://www.youtube.com/watch?v=oeQhIN9utvE" target="_blank"">![Add Chat SDK to custom project](http://chatsdk.co/wp-content/uploads/2017/02/CustomChatSDK.png)</a>
 
 First we need to add the Chat SDK files. Copy the development pods and ChatSDK.podspec file into your project. At the time of this being created the development pods are as below (These may change depending on the features you are using):
 
