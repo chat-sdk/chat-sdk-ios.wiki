@@ -4,7 +4,7 @@ Before you start we recommend watching the following video which runs through th
 
 <a href="https://www.youtube.com/watch?v=oeQhIN9utvE" target="_blank"">![Add Chat SDK to custom project](http://chatsdk.co/wp-content/uploads/2017/02/CustomChatSDK.png)</a>
 
-<a onclick="window.open ('http://www.google.com', ''); return false" href="javascript:void(0);"></a>
+<a onclick="window.open ('http://www.google.com', ''); return false" href="javascript:void(0);">![Add Chat SDK to custom project](http://chatsdk.co/wp-content/uploads/2017/02/CustomChatSDK.png)</a>
 
 First we need to add the Chat SDK files. Copy the development pods and ChatSDK.podspec file into your project. At the time of this being created the development pods are as below (These may change depending on the features you are using):
 
