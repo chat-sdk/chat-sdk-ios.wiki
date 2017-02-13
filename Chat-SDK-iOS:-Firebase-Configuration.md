@@ -8,7 +8,7 @@ Before you start we recommend watching the following video which runs through th
 
 You first need to create a Firebase account with which to link with your project:
 
-+ Go to the Firebase website and create an account
++ Go to the [Firebase website](https://console.firebase.google.com/) and create an account
 + Create a new project on the dashboard
 + Click on the project and then the database in the left hand menu
 + Copy the URL at the top of your browser, it should look something like this: `https://yourappname.firebaseio.com/`
