@@ -9,6 +9,10 @@
 7. [Twitter Login](https://github.com/chat-sdk/chat-sdk-ios/wiki/Chat-SDK-iOS:-Twitter-Login)
 8. [Installing Modules](https://github.com/chat-sdk/chat-sdk-ios/wiki/Installing-Modules)
 
+#### FAQ
+
+1. [Chat SDK Frequently Asked Questions](https://github.com/chat-sdk/chat-sdk-ios/wiki/Chat-SDK-FAQ)
+
 #### Architecture
 
 1. [Exploring the Chat SDK Architecture](https://github.com/chat-sdk/chat-sdk-ios/wiki/Exploring-the-Chat-SDK-Architecture)
