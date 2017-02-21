@@ -19,7 +19,7 @@ We have a team ready to help you add the features you need. If you send us an em
 
 ###How many users can Chat SDK support?
 
-We have tested the Chat SDK with 300,000 daily users and it works perfectly. That's will over 2 million monthly users! Really, Firebase is the only limitation in terms of scaling and Firebase can support millions of daily users. 
+We have tested the Chat SDK with 300,000 daily users and it works perfectly. That's with over 2 million monthly users! Really, Firebase is the only limitation in terms of scaling and Firebase can support millions of daily users. 
 
 ###What's the Firebase database schema?
 
