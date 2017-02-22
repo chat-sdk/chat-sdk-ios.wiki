@@ -19,3 +19,6 @@
 2. [Understanding the Chat SDK database](https://github.com/chat-sdk/chat-sdk-ios/wiki/Understanding-the-Chat-SDK-data-schema)
 3. [Understanding search in Chat SDK](https://github.com/chat-sdk/chat-sdk-ios/wiki/Understanding-search-in-Chat-SDK)
 
+#### Technical Notes
+
+1. [Custom Authentication with Android](https://github.com/chat-sdk/chat-sdk-ios/wiki/Technical-Note:-Custom-Authentication-with-Android)
