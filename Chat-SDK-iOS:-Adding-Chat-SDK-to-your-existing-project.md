@@ -8,13 +8,13 @@ Before you start we recommend watching the following video which runs through th
 
 First we need to add the Chat SDK files. Copy the development pods and ChatSDK.podspec file into your project. At the time of this being created the development pods are as below (These may change depending on the features you are using):
 
-ChatSDKFirebase
-ChatSDKModules
-ChatUI
-ChatUIElements
-Core
-CoreData
-FirebaseAdapter
++ ChatSDKFirebase
++ ChatSDKModules
++ ChatUI
++ ChatUIElements
++ Core
++ CoreData
++ FirebaseAdapter
 
 >**Note:** You can easily work out which files need to be added to your project. The ChatSDK Demo project is essentially a blank project with the Chat SDK added to it. This means you need to add all the folders outside of the example project.
 
