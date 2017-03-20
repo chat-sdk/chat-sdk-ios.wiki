@@ -1,4 +1,4 @@
-####Setup
+#### Setup
 
 1. [Running and testing the Chat SDK](https://github.com/chat-sdk/chat-sdk-ios/wiki/Chat-SDK-iOS:-Running-the-Chat-SDK)
 2. [Adding Chat SDK to your custom project](https://github.com/chat-sdk/chat-sdk-ios/wiki/Chat-SDK-iOS:-Adding-Chat-SDK-to-your-existing-project)
