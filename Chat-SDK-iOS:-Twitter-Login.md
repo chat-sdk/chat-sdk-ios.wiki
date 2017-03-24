@@ -1,10 +1,8 @@
-##Configuring the Chat SDK Facebook login
-
 The Chat SDK comes preconfigured on our test Facebook accounts meaning there is some configuration required to set up your own project. 
 
 >**NOTE:** You will need to have a Firebase account already created to complete this tutorial
 
-####Create a Twitter Developers Account
+#### Create a Twitter Developers Account
 + Go to the [Twitter developers page](https://apps.twitter.com/)
 + Create a new app for your project
 + Navigate to the **Keys and Access Tokens** page
@@ -19,7 +17,7 @@ Now you must configure your app with your Chat SDK project.
 + Open `URL types` and add a new Item Dictionary (with Document role as editor - see example project if needed)
 + Copy your **Consumer key** into the `Item 0` field preceded by twitterkit- (e.g. twitterkit-0123456789)
 
-####Configuring your Firebase account
+#### Configuring your Firebase account
 
 1. Navigate to your [Firebase dashboard](https://console.firebase.google.com/)
 4. Click your Firebase app
