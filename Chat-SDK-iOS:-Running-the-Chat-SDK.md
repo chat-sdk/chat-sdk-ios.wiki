@@ -2,9 +2,9 @@ The Chat SDK comes ready to run straight out of the box. You can load, compile a
 
 Before you start we recommend watching the following video which runs through the entire process. You can then work through with the step by step instructions below.
 
-<a href="https://www.youtube.com/watch?v=3zfc864Qf-4" target="_blank"">![Run the Chat SDK](http://chatsdk.co/wp-content/uploads/2017/02/ChatSDKAdd.png)</a>
+[![Run the Chat SDK](http://chatsdk.co/wp-content/uploads/2017/02/ChatSDKAdd.png)](https://www.youtube.com/watch?v=3zfc864Qf-4)
 
-##Downloading Chat SDK from Github
+## Downloading Chat SDK from Github
 
 There are a number of ways you can access the Chat SDK from Github:
 
@@ -30,12 +30,12 @@ We recommend cloning the project to access it. Cloning the project allows you to
 git clone https://github.com/chat-sdk/chat-sdk-ios.git
 ```   
  
-####Download the project
+#### Download the project
 
 + Click the `Clone or download` button
 + Click `Download ZIP`
 
-##Running the Chat SDK
+## Running the Chat SDK
 
 To run the project you will first need to ensure you have Cocoapods installed on your computer. If you haven't come across Cocoapods before or don't have it installed already, follow the first part of [this tutorial](https://www.raywenderlich.com/97014) which will take you through the process.
 
