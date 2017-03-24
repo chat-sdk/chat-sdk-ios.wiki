@@ -1,4 +1,4 @@
-##Installing Modules
+## Installing Modules
 
 Modules are discrete pieces of functionality which can be used to extend the Chat SDK. Modules can add features such as:
 
@@ -37,7 +37,7 @@ For a submodule:
 
     pod "[Module Name]/[Sub module name]", :path => "[Path to module]"
 
-###Module Example
+### Module Example
 
 For example, the two factor authentication module would look like this:
 
@@ -48,7 +48,7 @@ With the following being added to the ```Podfile```.
 
     pod "TwoFactorAuth", :path => "../TwoFactorAuth"
 
-###Submodule Example
+### Submodule Example
 
 For example, the audio messages submodule would look like this:
 
@@ -60,21 +60,13 @@ With the following being added to the ```Podfile```.
 
     pod "ChatSDKFirebase/AudioMessages", :path => "../ChatSDKFirebase"
 
-###Enabling the module
+### Enabling the module
 
 Next you need to install the module by running this command in the command line. 
 
     pod install
 
-Once the module is installed, you need to enable it. 
-
-Open the ```BModules.h``` file and uncomment the line associated with the module. 
-
-    // Pods/Development Pods/ChatSDK/Core/Core/Classes/BModules.h
-    
-    #import <ChatSDKFirebase/AudioMessages.h>
-    
-This will enable the module. 
+Now the module will be installed and enabled.
 
 ### Extra instructions
 
