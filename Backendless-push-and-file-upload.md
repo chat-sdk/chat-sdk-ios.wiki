@@ -1,4 +1,4 @@
-##Installation
+## Installation
 
 + Download and unzip the module
 + Add the folder `Backendless` to `ChatSDK/ChatSDKModules`
@@ -45,7 +45,7 @@ Make sure the following methods are added:
 }
 ```
 
-###For file upload
+### For file upload
 In the `AppDelegate.m` add the following:
 ```
 #import <ChatSDKModules/BBackendlessUploadHandler.h>
