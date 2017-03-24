@@ -1,5 +1,3 @@
-## Configuring the Backendless for the Chat SDK
-
 The Chat SDK relies on Backendless for push notifications. Some configuration is required to get push notifications for your project.
 
 #### Create a Backendless Developers Account
