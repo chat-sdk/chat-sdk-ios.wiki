@@ -1,10 +1,10 @@
-##Configuring the Chat SDK Facebook login
+## Configuring the Chat SDK Facebook login
 
 The Chat SDK comes preconfigured on our test Facebook accounts meaning there is some configuration required to set up your own project. 
 
 >**NOTE:** You will need to have a Firebase account already created to complete this tutorial
 
-####Create a Facebook Developers Account
+#### Create a Facebook Developers Account
 + Go to the [Facebook developers page](https://developers.facebook.com/)
 + Create a new app for your project
 + Navigate to the Facebook app page
@@ -32,7 +32,7 @@ Navigate to the settings page of your Facebook developers account
 + Set **Log in-app purchase events automatically** to **off**
 + Click the App Review tab and **enable access** by the general public
 
-####Configuring your Firebase account
+#### Configuring your Firebase account
 
 1. Navigate to your Facebook app dashboard
 2. Copy your **AppID** and **App Secret**
