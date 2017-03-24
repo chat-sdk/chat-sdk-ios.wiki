@@ -39,7 +39,7 @@ No-SQL databases have the following properties:
 
 The main reason to use a no-SQL database is that it is much easier to scale up. Synchronising databases on multiple servers presents fewer technical challenges than for a relational database. 
 
-##Chat SDK Schema
+## Chat SDK Schema
 To start off, lets look at a simplified example of the Chat SDK's schema and then build up slowly until we look at a full example. 
 
 The Chat SDK has three main entities:
