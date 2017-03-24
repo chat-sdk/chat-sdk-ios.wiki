@@ -18,13 +18,13 @@ pod "ChatSDK/ChatUI", :path => "[path to Chat SDK]"
 
 Each of these modules is encapsulated using interfaces (called protocols in iOS). You can view all the interfaces used by the app by looking at the **Core** module. There you will see a folder called **Entities** and another called **Interfaces**. 
 
-###Entities Folder
+### Entities Folder
 
 The entity interfaces define the characteristics that each entity should have. For example, the user entity must have method to set and get the _name_ property. 
 
 What this means is that in principle, you could create your own entity classes and as long as they conform to the `PUser` interface, they will work with the Chat SDK. 
 
-###Interfaces Folder and Network Adapter
+### Interfaces Folder and Network Adapter
 
 This folder contains the interfaces that are used by the network adapter. The network adapter is a complex class that has multiple roles including sending and recieving messages, updating user profile, user search etc... For this reason, the network adapter is broken up into a number of **handler** classes. 
 
@@ -50,7 +50,7 @@ The purpose of this architecture is to make the code easier to read and extend. 
 
 Equally if you want to see how a piece of functionality works, you can just look at the relevant handler class. 
 
-####Network Adapter Class
+#### Network Adapter Class
 
 The Network adapter class is a container for all the handlers. It's defined by the `BNetworkFacade` interface which looks like this:
 
@@ -84,7 +84,7 @@ For a real life example you can look at the [BFirebaseNetworkAdapter](https://gi
 
 To understand this better, lets look at a practical example. 
 
-####Example - Adding a last online handler
+#### Example - Adding a last online handler
 
 Currently the Firebase Network Adapter doesn't have the ability to know when a user was last online. However, since the handler exists, it would be easy to add this functionality. 
 
@@ -105,7 +105,7 @@ Now you would need to add your new handler to the Firebase Network adapter. The 
 	adapter.lastOnline = [[YourLastOnlineHandler alloc] init];
 ```
 
-###Using a handler
+### Using a handler
 
 Now that you know how to define a handler, it's useful to know how to call a handler from the code. 
 
@@ -125,7 +125,7 @@ To send a message, you would use:
 
 A good approach to learn the SDK is first to identify the handler you are interested in and then search for it in the code. There you will see how it can be used. 
 
-##Customizing the user interface
+## Customizing the user interface
 
 Just as the network code is accessed through a **network manager** and then a **network adapter**, the user interface elements can be accessed in a similar way through the **interface manager** and **interface adapter**.
 
