@@ -1,5 +1,3 @@
-## Configuring the Chat SDK Facebook login
-
 The Chat SDK comes preconfigured on our test Facebook accounts meaning there is some configuration required to set up your own project. 
 
 >**NOTE:** You will need to have a Firebase account already created to complete this tutorial
