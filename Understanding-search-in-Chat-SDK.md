@@ -1,6 +1,6 @@
 If you have used Firebase before you will know that the database is in JSON format instead of an SQL database. This means that querying data is performed in a different way. 
 
-####Classic Search:
+#### Classic Search:
 When searching with an SQL database we would normally search using a query. Limits would be placed on the query before returning all the data which conforms to it. For example you can see how CoreData stores its objects in tables and how Parse used to query its tabulated database:
 
 ```ObjC
@@ -14,7 +14,7 @@ query.limit = 1;
 ```
 ![CoreData SQL data structure](http://chatsdk.co/wp-content/uploads/2017/02/coreData-mySQL.png)
 
-####Firebase Search
+#### Firebase Search
 
 Firebase stores its data in JSON format. You can imagine it like a tree. The individual branches are the specific objects contained in the project, the smaller branches attached to those are the details specific to those objects. The more specific we get the further along each branch we go. 
 
@@ -28,7 +28,7 @@ This data structure is very efficient for an instant messaging service because i
 
 The disadvantage is this data structure isn't very efficient for searching. This is due to not being able to search a tree structure as efficiently as searching specific tables - instead of being able to search a single table we have to traverse to the ends of lots of branches. Because of this we need to modify our database to ensure that we can search for specific users quickly and accurately.
 
-####SearchIndex
+#### SearchIndex
 To search more efficiently we create a searchIndex for specific areas of data. This means we only need to perform our search on a specific subset of data instead of needing to search the entire database. This area contains all the information which users are able to search for (name, email etc). 
 
 >**Note:** This makes it important to keep this data updated with the users latest information
@@ -50,7 +50,7 @@ Below you can see an example of storing specific user information. Each user has
 
 Any value we might want to search for can be added to this specific area of the database. 
 
-####Security Rules
+#### Security Rules
 
 Before we look at the search code it is worth mentioning that some modifications are needed to the project security rules to improve the search functionality. 
 
@@ -81,7 +81,7 @@ We have added rules specifically for the searchIndex.
 
 >**Note:** If you are unsure on how to add these security rules you can checkout the rules.json file included in the Chat SDK download or get in touch and we'll help you out
 
-####Search Flow
+#### Search Flow
 When designing your app you need to decide which entries of a user's profile (or details of a chat thread if you want to include chats search) need to be searchable. We can then update the searchIndex when the object is updated.
 
 Chat SDK already has user search implemented so I will be using example for this, thread search would be dealt with in a similar manner.
@@ -133,7 +133,7 @@ We call this code from the user's profile page in the ChatSDK meaning we refresh
 });
 ```
 
-####Searching for users
+#### Searching for users
 
 Now we are ready to look at how we search for users in the ChatSDK
 
