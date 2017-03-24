@@ -1,4 +1,4 @@
-###Summary
+### Summary
 This article talks about the following:
 
 + The difference between SQL and no-SQL databases
@@ -8,7 +8,7 @@ This article talks about the following:
 + A full annotated example of the Chat SDK schema
 + How data is updated in real-time using Firebase
 
-###Relational database vs no-SQL database
+### Relational database vs no-SQL database
 Firebase uses a no-SQL database to store data on the backend. In this document, I'll explain the data schema used by the Chat SDK and some of the design decisions that lead us to that data layout. 
 
 There are a number of differences between relational and no-SQL databases that are important to understand. 
@@ -91,7 +91,7 @@ entity-type/entity-id/entity-property
 ``` 
 These paths are important because they allow us to make relationships between data in our code. 
 
-####Many-to-Many relationships
+#### Many-to-Many relationships
 In the example above, we can see that it's very easy to define one-to-many or parent-to-child relationships using the no-SQL database. 
 
 Defining many-to-many relationships is also possible. 
@@ -153,7 +153,7 @@ This is similar to the previous example but now we've added a new array to the u
 >**Note**  
 > Jack's user object doesn't have a threads path because he's not a member of any thread. This means that his data schema is actually different to the other users. In a no-SQL database this isn't a problem. In our code, when we see that the threads path is null, we will assume that Jack isn't a member of any threads. 
 
-####A practical example
+#### A practical example
 Imagine that we wanted to show a list of the users that are in a particular thread. First we would use our code to query the database to get a particular thread object. We could request the path `threads/2`. This would return the following: 
 
 ```
@@ -200,7 +200,7 @@ entity-type: {
 }
 ```
 
-##Full example
+## Full example
 
 Below is a screenshot from the database of an active Chat SDK installation. 
 
@@ -208,7 +208,7 @@ Below is a screenshot from the database of an active Chat SDK installation.
 
 Here you can see a full example of the data schema used by the Chat SDK. 
 
-###How the chat uses the data in real-time
+### How the chat uses the data in real-time
 
 Lets look at how the Chat SDK uses this data to provide real-time instant messaging. 
 
