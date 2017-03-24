@@ -4,7 +4,7 @@ Before you start we recommend watching the following video which runs through th
 
 <a href="https://www.youtube.com/watch?v=oeQhIN9utvE" target="_blank"">![Add Chat SDK to custom project](http://chatsdk.co/wp-content/uploads/2017/02/CustomChatSDK.png)</a>
 
-##Adding the Chat SDK files to your project
+## Adding the Chat SDK files to your project
 
 First we need to add the Chat SDK files. Copy the development pods and ChatSDK.podspec file into your project. At the time of this being created the development pods are as below (These may change depending on the features you are using):
 
@@ -54,7 +54,7 @@ Finally we need to make some additions to the project info.plist.
 
 >**Note:** You can click a row, then CTRL + C, click the bottom of your project Info.plist and press CTRL + V to save a lot of time copying the rows over directly.
 
-##Initialising Chat SDK in your project
+## Initialising Chat SDK in your project
 
 Now we need to add some code to the app delegate:
 
