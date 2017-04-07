@@ -8,7 +8,7 @@ The Chat SDK comes preconfigured on our test Facebook accounts meaning there is 
 + Navigate to the Facebook app page
 + Copy the Facebook AppID
 
->**Note:**A guide can be found [here](https://developers.facebook.com/docs/ios/getting-started). You only need to complete step 1. 
+>**Note:** A guide can be found [here](https://developers.facebook.com/docs/ios/getting-started). You only need to complete step 1. 
 
 Now you must configure your app with your Chat SDK project. 
 
