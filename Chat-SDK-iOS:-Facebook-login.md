@@ -17,6 +17,8 @@ Now you must configure your app with your Chat SDK project.
 + Add the AppID in the `FacebookAppID` field in the plist
 + Open `URL types -> Item 0 -> URL Schemes` and then add your AppID with "fb" at the front (e.g. fb0123456789). 
 
++ Add a new item to the plist called `LSApplicationQueriesSchemes` of type `Array`. Add a new entry `fbauth2`. 
+
 Navigate to the settings page of your Facebook developers account
 
 + Click **Add Platform**, at the bottom of the screen, and select **iOS**
