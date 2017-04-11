@@ -3,7 +3,7 @@ For more info see the [pull request](https://github.com/robbiehanson/XMPPFramewo
 
 On Android, Smack has [OMEMO support but is still in development](https://github.com/igniterealtime/Smack/pull/117), and in order for it to work one needs [smack-omemo](https://github.com/vanitasvitae/smack-omemo) and for the actual encryption you need [smack-omemo-signal](https://github.com/vanitasvitae/smack-omemo-signal) which is just a wrapper around [libsignal-java](https://github.com/WhisperSystems/libsignal-protocol-java)
 
-Because both libraries depends on libsignal which is licensed under GPLv3 and there is no other implementation for the Signal protocol one can use it in closed source mobile applications.
+Because both libraries depend on libsignal which is licensed under GPLv3 and there is no other implementation for the Signal protocol one cannot use it in closed source mobile applications.
 
 An alternative is to use [Olm](https://matrix.org/docs/spec/olm.html) and Megolm [https://matrix.org/git/olm/tree/](https://matrix.org/git/olm/tree/), which is licensed under Apache 2.0, and which is implemented in C and has Java and Objective-C wrappers (SDK/libraries) , which can be used by Smakc and XMPPFramework
 
