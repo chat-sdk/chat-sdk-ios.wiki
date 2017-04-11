@@ -22,3 +22,7 @@
 #### Technical Notes
 
 1. [Custom Authentication with Android](https://github.com/chat-sdk/chat-sdk-ios/wiki/Technical-Note:-Custom-Authentication-with-Android)
+
+#### XMPP
+
+1. [OMEMO with XMPP](https://github.com/chat-sdk/chat-sdk-ios/wiki/OMEMO-With-XMPP)
