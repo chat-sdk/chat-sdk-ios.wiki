@@ -8,7 +8,8 @@ Because both libraries depend on libsignal which is licensed under GPLv3 and the
 An alternative is to use [Olm](https://matrix.org/docs/spec/olm.html) and Megolm [https://matrix.org/git/olm/tree/](https://matrix.org/git/olm/tree/), which is licensed under Apache 2.0, and which is implemented in C and has Java and Objective-C wrappers (SDK/libraries) , which can be used by Smakc and XMPPFramework
 
 However, there is still ongoing discussion on the XMPP mailing list about the OMEMO spec itself and how to bundle the encryption library (Olm or Signal) output inside it: 
-[https://github.com/xsf/xeps/pull/460](https://github.com/xsf/xeps/pull/460)
-[https://mail.jabber.org/pipermail/standards/2017-March/](https://mail.jabber.org/pipermail/standards/2017-March/)
-[https://mail.jabber.org/pipermail/standards/2017-April/](https://mail.jabber.org/pipermail/standards/2017-April/)
+1. [https://github.com/xsf/xeps/pull/460](https://github.com/xsf/xeps/pull/460)
+2. [https://mail.jabber.org/pipermail/standards/2017-March/](https://mail.jabber.org/pipermail/standards/2017-March/)
+3. [https://mail.jabber.org/pipermail/standards/2017-April/](https://mail.jabber.org/pipermail/standards/2017-April/)
+
 (search for "omemo" or "OMEMO (XEP-0384) use of X3DH / XEdDSA")
