@@ -1,6 +1,6 @@
 When adding modifications to the Chat SDK it is important to ensure that fixes are applied to the entire framework and not just added to the code. This especially applies to the Chat SDK settings which could easily be applied with small code fixes but which should instead be added to enable easy modification. In this wiki we will be looking at modifications made to the Chat SDK and added to its settings. We will be looking at their functionality and also the effect they have one the code.
 
-###App Badge Notifications
+#### App Badge Notifications
 **Function:** Apps in iOS can have notification numbers associated with them. The Chat SDK modifies this value depending on the number of private messages are unread. Developers should be able to enable/disable this functionality in the app settings plist.
 
 **Setting the value:** Set the `app_badge_enabled` BOOL in the project plist to `YES` or `NO`. This will turn on or off the app badge being set by the number of unread messages.
@@ -12,7 +12,7 @@ When adding modifications to the Chat SDK it is important to ensure that fixes a
         [UIApplication sharedApplication].applicationIconBadgeNumber = badge;
     }
 ```
-###User Chat Information
+#### User Chat Information
 **Function:** The chat view controller allows you a large amount of control over the users in the chat. You can enable your users to see other users talking as well as access their profiles. There is also much scope for adding chat moderators and admins from the BUsersViewController. This functionality might not be needed in an app meaning we have added a way to disable this.
 
 **Setting the value:** Set the `user_chat_info_enabled` BOOL in the project plist to `YES` or `NO`. This will turn on or off users being able to open the BUsersViewController.
