@@ -21,7 +21,8 @@
 
 #### Technical Notes
 
-1. [Custom Authentication with Android](https://github.com/chat-sdk/chat-sdk-ios/wiki/Technical-Note:-Custom-Authentication-with-Android)
+1. [Settings view - modifying or adding new app settings](https://github.com/chat-sdk/chat-sdk-ios/wiki/Chat-SDK-iOS:-Settings-configuration)
+2. [Custom Authentication with Android](https://github.com/chat-sdk/chat-sdk-ios/wiki/Technical-Note:-Custom-Authentication-with-Android)
 
 #### XMPP
 
