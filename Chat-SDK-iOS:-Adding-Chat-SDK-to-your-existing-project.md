@@ -2,6 +2,8 @@ When using the Chat SDK you can either add it to a current project or build your
 
 Before you start we recommend watching the following video which runs through the entire process.
 
+[![Add Chat SDK to custom project](http://chatsdk.co/wp-content/uploads/2017/02/CustomChatSDK.png)](https://www.youtube.com/watch?v=oeQhIN9utvE)
+
 <a href="https://www.youtube.com/watch?v=oeQhIN9utvE" target="_blank"">![Add Chat SDK to custom project](http://chatsdk.co/wp-content/uploads/2017/02/CustomChatSDK.png)</a>
 
 ## Adding the Chat SDK files to your project
