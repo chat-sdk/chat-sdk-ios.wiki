@@ -4,7 +4,7 @@ In this tutorial we are going to be focusing on Firebase set up as this is requi
 
 Before you start we recommend watching the following video which runs through the entire process. You can then work through with the step by step instructions below.
 
-<a href="https://www.youtube.com/watch?v=wCPoMRe9kp8" target="_blank"">![Add Chat SDK to custom project](http://chatsdk.co/wp-content/uploads/2017/02/ChatSDKFirebase.png)</a>
+[![Configure Chat SDK Firebase](http://chatsdk.co/wp-content/uploads/2017/02/ChatSDKFirebase.png)](https://www.youtube.com/watch?v=wCPoMRe9kp8)
 
 You first need to create a Firebase account with which to link with your project:
 
