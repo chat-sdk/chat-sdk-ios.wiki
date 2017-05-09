@@ -6,19 +6,16 @@ Before you start we recommend watching the following video which runs through th
 
 ## Adding the Chat SDK files to your project
 
-First we need to add the Chat SDK files. Copy the development pods and ChatSDK.podspec file into your project. At the time of this being created the development pods are as below (These may change depending on the features you are using):
+First we need to add the Chat SDK files. Copy the development pods and ChatSDK.podspec file into your project. At the time of this being written the development pods are as below (These may change depending on the features you are using):
 
++ ChatSDK
 + ChatSDKFirebase
 + ChatSDKModules
-+ ChatUI
-+ ChatUIElements
-+ Core
-+ CoreData
-+ FirebaseAdapter
++ Docs
 
 >**Note:** You can easily work out which files need to be added to your project. The ChatSDK Demo project is essentially a blank project with the Chat SDK added to it. This means you need to add all the folders outside of the example project.
 
->**Note:** We recommend adding a copy of the rules.json so you have a copy of the basic security rules contained in your project
+>**Note:** We recommend adding a copy of the rules.json, README.md and the LICENSE.txt so you have a copy contained in your project
 
 Now load up your Podfile and make sure the target is pointing to the correct project. This is the example from our test project:
 
@@ -26,12 +23,19 @@ Now load up your Podfile and make sure the target is pointing to the correct pro
 
     target 'TestProject' do
 
-      pod "ChatSDK", :path => "../"
+      pod "ChatSDKCore”, :path => “../ChatSDK/ChatSDKCore”
+      pod "ChatSDKUI”, :path => "../ChatSDK/ChatSDKUI”
+      pod "ChatSDKCoreData”, :path => "../ChatSDK/ChatSDKCoreData”
+      pod "ChatSDKFirebaseAdapter”, :path => "../ChatSDK/ChatSDKFirebaseAdapter”
+
       #pod "ChatSDKModules/Backendless", :path => "ChatSDKModules"
 
     end
 
+>**Note:** It is important to understand what the code here actually means as some users have had difficulty in linking in their podfile. Think of this file being a link between the podfile to the Chat SDK podspecs. You need to create a link between the two, you can use `../` to go out of a folder and `FolderName` to go into a folder. 
+
 >**Note:** If you want to use Backendless for push notifications you can use the [following tutorial](https://github.com/chat-sdk/chat-sdk-ios/wiki/ChatSDK-iOS:-Backendless-Configuration) to set up it.
+
 
 Load up the terminal and change the folder to the one containing your project. Call the below code to update the pods:
 
