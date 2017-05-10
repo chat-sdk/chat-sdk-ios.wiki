@@ -18,8 +18,8 @@ To correctly download all the Chat SDK code to your project with Cocoapods you n
 
 To do with you have two tools:
 
-`../` This allows you to go out of the folder you are currently in
-`FolderName` This allows you to go into a folder
++ `../` This allows you to go out of the folder you are currently in
++ `FolderName` This allows you to go into a folder
 
 Now, using these two tools you have to trace the path from your podfile to your individual podspec. Let's look at an example:
 
