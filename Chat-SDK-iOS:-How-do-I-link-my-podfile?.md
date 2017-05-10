@@ -35,10 +35,12 @@ We want to do the following:
 
 This means the podfile should look like this:
 
-`  pod "ChatSDKCore", :path => "../ChatSDK/ChatSDK/ChatSDKCore"`
-  `pod "ChatSDKUI", :path => "../ChatSDK/ChatSDK/ChatSDKUI"`
-  `pod "ChatSDKCoreData", :path => "../ChatSDK/ChatSDK/ChatSDKCoreData"`
-  `pod "ChatSDKFirebaseAdapter", :path => "../ChatSDK/ChatSDK/ChatSDKFirebaseAdapter"`
+```
+   pod "ChatSDKCore", :path => "../ChatSDK/ChatSDK/ChatSDKCore"
+   pod "ChatSDKUI", :path => "../ChatSDK/ChatSDK/ChatSDKUI"
+   pod "ChatSDKCoreData", :path => "../ChatSDK/ChatSDK/ChatSDKCoreData"
+   pod "ChatSDKFirebaseAdapter", :path => "../ChatSDK/ChatSDK/ChatSDKFirebaseAdapter"
+```
 
 You can see the path is showing the podfile the correct directions to the podspec.
 
