@@ -12,6 +12,7 @@
 #### FAQ
 
 1. [Chat SDK Frequently Asked Questions](https://github.com/chat-sdk/chat-sdk-ios/wiki/Chat-SDK-FAQ)
+2. [Linking the podfile to the chat podspec](https://github.com/chat-sdk/chat-sdk-ios/wiki/Chat-SDK-iOS:-How-do-I-link-my-podfile%3F)
 
 #### Architecture
 
