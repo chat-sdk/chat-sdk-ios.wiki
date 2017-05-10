@@ -4,9 +4,9 @@ When adding the Chat SDK to your project you need to ensure that it has been cor
 
 This is the best place to start for this explanation as it is worth understanding how Chat SDK fits together. You will see a number of different files:
 
-**ChatSDK:** This folder contains the complete Chat SDK code. If you look inside you will see a number of folders. These folders are the separate chat modules. Each contains a specific type of code which has been split apart for simplicity.
-**ChatSDKFirebase:** This folder probably only contains a podspec. It is used for if you want to add additional features to the Chat SDK. You would then add the typingIndicator feature to this folder to quickly enable the functionality
-**ChatSDKModules:** This folder is used for adding specific functional modules to the Chat SDK
++ **ChatSDK:** This folder contains the complete Chat SDK code. If you look inside you will see a number of folders. These folders are the separate chat modules. Each contains a specific type of code which has been split apart for simplicity.
++ **ChatSDKFirebase:** This folder probably only contains a podspec. It is used for if you want to add additional features to the Chat SDK. You would then add the typingIndicator feature to this folder to quickly enable the functionality
++ **ChatSDKModules:** This folder is used for adding specific functional modules to the Chat SDK
 
 The most important folder to be aware of is the ChatSDK folder as this contains all the standard code for the chat. This folder contains module folders for each area of the code and you will see each folder contains an individual podspec.
 
