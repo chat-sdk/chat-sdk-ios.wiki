@@ -27,11 +27,11 @@ Now, using these two tools you have to trace the path from your podfile to your 
 
 We want to do the following:
 
-Go out of our project folder: ../
-Go into our ChatSDK folder: ChatSDK/
-Go into the next ChatSDK folder: ChatSDK/
-Go into the appropriate module folder: ChatSDKCore/
-We have now found our podspec
++ Go out of our project folder: ../
++ Go into our ChatSDK folder: ChatSDK/
++ Go into the next ChatSDK folder: ChatSDK/
++ Go into the appropriate module folder: ChatSDKCore/
++ We have now found our podspec
 
 This means the podfile should look like this:
 
@@ -42,3 +42,4 @@ This means the podfile should look like this:
 
 You can see the path is showing the podfile the correct directions to the podspec.
 
+Depending on your project structure will determine the paths required. Your folder names could be different, the Chat SDK could be higher or lower in the project folders, the key thing is to always know where your Chat SDK podspecs are and be able to trace a direct line between them. Once you have this it should be easy to link them together.
