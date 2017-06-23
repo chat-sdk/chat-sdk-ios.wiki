@@ -16,11 +16,11 @@ If you want to use many libraries that depend on Firebase, the best option is to
 pod "ChatSDKCore", :path => "../ChatSDK/ChatSDKCore"
 pod "ChatSDKUI", :path => "../ChatSDK/ChatSDKUI"
 pod "ChatSDKCoreData", :path => "../ChatSDK/ChatSDKCoreData"
-~~pod "ChatSDKFirebaseAdapter", :path => "../ChatSDK/ChatSDKFirebaseAdapter"~~
 
 pod "Firebase/Database"
 pod "Firebase/Auth"
 pod "Firebase/Core"
 ```
 
+After this, you can include any dependencies you like in your Podfile. Note, that if you use any modules that depend on the ChatSDKFirebaseAdapter, you would need to also drag the code for those modules into Xcode directly. 
 
