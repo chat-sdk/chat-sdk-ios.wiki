@@ -1,12 +1,12 @@
-Here is a proposed scheme for end-to-end encryption. In each of these examples we will imagine a chat between various imaginary users: User A, User B, User C etc... 
+Here is a proposed scheme for end-to-end encryption. In each of these examples we will imagine a chat between various users: User A, User B, User C etc... 
 
 ### One-to-one chat
 
 1) Users A and B generate new public private key pairs and store the public key on their vcard / user profile
 2) User A starts a new conversation with User B
-3) User A downloads User B's public key
+3) User A downloads User B's public key from the vcard / profile
 4) User A sends a message to User B. The message is encrypted using User B's public key
-5) User B recieves the message and decrypts it using the private key
+5) User B receives the message and decrypts it using the private key
 
 ### Multi user chat
 
