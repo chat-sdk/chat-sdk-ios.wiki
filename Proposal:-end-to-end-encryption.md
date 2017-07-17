@@ -15,3 +15,5 @@ Here is a proposed scheme for end-to-end encryption. In each of these examples w
 3) User A downloads the public keys of Users B and C
 4) User A sends a new message. The payload is encrypted twice, once with User B's public key and once with User C's public key
 5) The message is sent to Users B and C
+6) Users B and C each find their version of the payload and decrypt it using their private key
+
