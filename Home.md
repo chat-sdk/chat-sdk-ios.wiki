@@ -29,3 +29,7 @@
 #### XMPP
 
 1. [OMEMO with XMPP](https://github.com/chat-sdk/chat-sdk-ios/wiki/OMEMO-With-XMPP)
+
+#### Proposals
+
+1. [End-to-end encryption](https://github.com/chat-sdk/chat-sdk-ios/wiki/Proposal:-end-to-end-encryption)
