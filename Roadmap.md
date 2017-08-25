@@ -1,6 +1,6 @@
 1. Android XMPP Project
 2. iOS XMPP
-..1. Read receipts
+  * Read receipts
   2. Audio messages 
   3. Video messages
 3. Android XMPP
