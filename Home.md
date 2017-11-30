@@ -1,13 +1,8 @@
 #### Setup
 
-1. [Running and testing the Chat SDK](https://github.com/chat-sdk/chat-sdk-ios/wiki/Chat-SDK-iOS:-Running-the-Chat-SDK)
-2. [Adding Chat SDK to your custom project](https://github.com/chat-sdk/chat-sdk-ios/wiki/Chat-SDK-iOS:-Adding-Chat-SDK-to-your-existing-project)
 3. [Firebase Configuration](https://github.com/chat-sdk/chat-sdk-ios/wiki/Chat-SDK-iOS:-Firebase-Configuration)
-4. [Backendless Configuration](https://github.com/chat-sdk/chat-sdk-ios/wiki/Chat-SDK-iOS:-Backendless-Configuration)
-5. [Backendless push and file upload](https://github.com/chat-sdk/chat-sdk-ios/wiki/Backendless-push-and-file-upload)
 6. [Facebook Login](https://github.com/chat-sdk/chat-sdk-ios/wiki/Chat-SDK-iOS:-Facebook-login)
 7. [Twitter Login](https://github.com/chat-sdk/chat-sdk-ios/wiki/Chat-SDK-iOS:-Twitter-Login)
-8. [Installing Modules](https://github.com/chat-sdk/chat-sdk-ios/wiki/Installing-Modules)
 
 #### FAQ
 
@@ -33,3 +28,12 @@
 #### Proposals
 
 1. [End-to-end encryption](https://github.com/chat-sdk/chat-sdk-ios/wiki/Proposal:-end-to-end-encryption)
+
+#### Deprecated
+These guides are no longer current and are for reference only. 
+
+1. [Running and testing the Chat SDK](https://github.com/chat-sdk/chat-sdk-ios/wiki/Chat-SDK-iOS:-Running-the-Chat-SDK)
+2. [Adding Chat SDK to your custom project](https://github.com/chat-sdk/chat-sdk-ios/wiki/Chat-SDK-iOS:-Adding-Chat-SDK-to-your-existing-project)
+3. [Backendless Configuration](https://github.com/chat-sdk/chat-sdk-ios/wiki/Chat-SDK-iOS:-Backendless-Configuration)
+4. [Backendless push and file upload](https://github.com/chat-sdk/chat-sdk-ios/wiki/Backendless-push-and-file-upload)
+
