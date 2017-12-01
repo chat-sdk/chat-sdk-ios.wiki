@@ -1,8 +1,8 @@
 #### Setup
 
-3. [Firebase Configuration](https://github.com/chat-sdk/chat-sdk-ios/wiki/Chat-SDK-iOS:-Firebase-Configuration)
-6. [Facebook Login](https://github.com/chat-sdk/chat-sdk-ios/wiki/Chat-SDK-iOS:-Facebook-login)
-7. [Twitter Login](https://github.com/chat-sdk/chat-sdk-ios/wiki/Chat-SDK-iOS:-Twitter-Login)
+1. [Firebase Configuration](https://github.com/chat-sdk/chat-sdk-ios/wiki/Chat-SDK-iOS:-Firebase-Configuration)
+2. [Facebook Login](https://github.com/chat-sdk/chat-sdk-ios/wiki/Chat-SDK-iOS:-Facebook-login)
+3. [Twitter Login](https://github.com/chat-sdk/chat-sdk-ios/wiki/Chat-SDK-iOS:-Twitter-Login)
 
 #### FAQ
 
