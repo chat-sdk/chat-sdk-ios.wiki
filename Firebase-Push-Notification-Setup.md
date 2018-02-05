@@ -1,10 +1,10 @@
 To setup Firebase Cloud Messaging you first need to follow:
 
-1. Setup an [APN certificate](https://firebase.google.com/docs/cloud-messaging/ios/certs). 
-2. Inside your project in the Firebase console, select the gear icon, select Project Settings, and then select the Cloud Messaging tab.
+1. Setup an [APN key](https://firebase.google.com/docs/cloud-messaging/ios/certs). 
+2. Inside your project in the Firebase console, select the gear icon, select **Project Settings**, and then select the **Cloud Messaging** tab.
 3. In APNs authentication key under iOS app configuration, click the Upload button.
-4. Browse to the location where you saved your key, select it, and click Open. Add the key ID for the key (available in Certificates, Identifiers & Profiles in the Apple Developer Member Center) and click Upload.
-5. Enable the push notifications Capability in your Xcode project **Project -> Capabilities -> Push Notifications**
+4. Browse to the location where you saved your key, select it, and click Open. Add the **Key ID** (available in Certificates, Identifiers & Profiles in the Apple Developer Member Center) and click upload.
+5. Enable the push notifications capability in your Xcode project **Project -> Capabilities -> Push Notifications**
 6. Add the Server key from the Firebase console **Settings -> Cloud Messaging -> Project credentials** to the `cloud_messaging_server_key` entry in **Info.plist -> chat_sdk -> firebase**
 
 >**Note:**
